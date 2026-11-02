@@ -1,0 +1,6 @@
+baseURL = 'https://jsnr.org'
+locale = 'en-us'
+title = 'jsnr.org'
+
+[markup.goldmark.renderer]
+	unsafe = true

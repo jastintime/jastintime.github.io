@@ -1,0 +1,84 @@
+:root {
+    line-height: 1.6;
+    -moz-text-size-adjust: none;
+    -webkit-text-size-adjust: none;
+    text-size-adjust: none;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+body, h1, h2, h3, h4, h5, h6, p {
+    font-weight: normal;
+}
+
+body {
+	font-size: 16px;
+	font-family: Charter, 'Bitstream Charter', 'Sitka Text', Cambria, serif;
+	font-weight: normal;
+	margin-top: 3%;
+	margin-left: auto;
+	margin-right: auto;
+	max-width: 80%;
+}
+
+
+h1 { font-size: 2.5em; }
+h2 { font-size: 2.1764em; }
+h3 { font-size: 1.8946em; }
+h4 { font-size: 1.6494em; }
+h5 { font-size: 1.4359em; }
+p { font-size: 1.25em; }
+small { font-size: 1.0882em; }
+
+a:link {
+	color: inherit;
+}
+
+figure {
+	margin: 0 0 1rem;
+}
+
+figure img {
+	height: auto;
+	width: 100%;
+	object-fit: contain;
+}
+
+figcaption p {
+	font-size: small;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+tbody {
+	box-sizing: border-box;
+}
+
+table th,
+table td {
+	padding: 0.5em 1em;
+	border: 1px solid #dfe2e5;
+}
+
+@media print {
+	nav {
+		display: none;
+	}
+}
+
+nav ul {
+	list-style-type: none;
+	margin:0;
+	padding:0;
+	display: flex;
+}
+
+nav ul a {
+	display: block;
+	padding: 0 2em 0 0;
+	font-size: 1.4359em;
+}
