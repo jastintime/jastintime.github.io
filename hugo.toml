@@ -1,6 +1,9 @@
 baseURL = 'https://jsnr.org'
 locale = 'en-us'
 title = 'jsnr.org'
+# dont have this yet
+disableKinds = ["taxonomy", "term"]
+
 
 [markup.goldmark.renderer]
 	unsafe = true
