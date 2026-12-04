@@ -3,17 +3,30 @@
   <head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="{{ "style.css" | relURL }}" type="text/css">
-    <title>{{ .Params.title }}</title>
+    <meta property="og:title" content="{{ .Title }}">
+    <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+    <meta property="og:url" content="{{ .Permalink }}">
+    {{- with .Params.ogimage }}
+      {{- with or ($.Resources.Get .) ( resources.Get .) }}
+    <meta property="og:image" content="{{.Permalink }}">
+      {{- end }}
+    {{- end }}
+
+    {{- with .Params.description }}
+    <meta name="description" content="{{ . }}">
+    <meta property="og:description" content="{{ . }}">
+    {{- end }}
+    <link rel="stylesheet" href="{{ "style.css" | absURL }}" type="text/css">
+    <title>{{ .Title }}</title>
   </head>
   <body>
   <nav>
   <ul id="menu">
-  <li class>
+  <li>
   <a href="/"> Home
   </a>
   </li>
-  <li class>
+  <li>
   <a href="/posts"> Posts
   </a>
   </li>
