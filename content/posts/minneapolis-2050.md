@@ -89,8 +89,7 @@ Despite smaller lots being illegal, plenty have survived by being grandfathered 
 | Transit 30          |              22.8 |
 | Transportation      |              14.4 |
 
-<details>
- <summary> how i got this data</summary>
+{{< details summary="How i got this data" >}}
  Data from [Future land use and Built Form 2040](https://opendata.minneapolismn.gov/datasets/cityoflakes::future-land-use-and-built-form-2040/) on October 17th 2026.
 
  With the following sqlite query used to get the table above
@@ -109,7 +108,7 @@ FROM landuse
 GROUP BY Built_Form
 ORDER BY Built_Form;
 ```
-</details>
+{{< /details >}}
 
 Zak Yudhishthu wrote a comprehensive article, [Minneapolis needs to reduce minimum lot sizes](https://streets.mn/2026/05/19/minneapolis-needs-to-reduce-minimum-lot-sizes/) on all the various advantages of minimum lot reform.
 
