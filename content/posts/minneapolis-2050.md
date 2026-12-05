@@ -176,7 +176,7 @@ Here's [wonderful video](https://www.youtube.com/watch?v=wzBL85kTwwo) on the top
 ## Reduce zoning districts
 
 Eliminating setbacks, minimum lot sizes and allowing commercial usage everywhere would make many of the Minneapolis 2040
-districts similar. Combing districts makes the zoning code easier to understand, spreads out development and is much
+districts similar. Combining districts makes the zoning code easier to understand, spreads out development and is much
 more predictable.
 
 The current 15 land use districts are divided into 6 categories, Urban Neighborhood, Residential Mixed-Used, Commercial
@@ -206,7 +206,7 @@ through 18 of the [City of Minneapolis Land Use Handbook](https://www.minneapoli
 
 The University Area overlay district should be eliminated, it adds small requirements that are already addressed
 elsewhere such as bicycle parking requirements. The Downtown Housing and Downtown parking overlay districts should be
-eliminated, the expansion of downtown parking is better controlled by other policy outside of Minneapolis 2050, such as
+eliminated, the expansion of downtown parking is better controlled by policies outside of Minneapolis 2050, such as
 a land value tax. The Harmon area overlay district should be eliminated, it limits heights in downtown, one of the most
 important parts of the city. The remaining overlay districts should remain but the restrictions should be reassessed to
 make sure they aren't too restrictive.
@@ -261,19 +261,18 @@ maybe and Jamison Whiting abstained due to not supporting the wholesale removal 
 
 > Will you vote to change zoning restrictions to encourage the development of 3-bedroom units–in multi-unit buildings–for growing Minneapolis families?
 
-The mayor and all answering councilors except Jamison Whiting said yes. Jamison Whiting abstained due to wanting overlay
-district to support scale of development where it makes sense.
+The mayor and all answering councilors except Jamison Whiting said yes. Jamison Whiting abstained due to wanting an overlay
+district to support this scale of development where it makes sense.
 
 > Will you vote for zoning reforms in Minneapolis to support more homes on all land within a half-mile of major transit stops, including LRT, BRT, and ABRT lines?
 
 The mayor and all answering council members except Michael Rainville and Jamison Whiting answered yes. Jamison Whiting
 abstained due to needing clarification on major transit stops as well as wanting zoning changes to align with local
-neighborhood context. Michael Rainville's responded no but his answer seems to be a yes, "No We need to increase the
-heights allowed close to major transit corridors as well as increase condo ownership next to major transit corridors".
+neighborhood context. Michael Rainville responded  "No We need to increase the heights allowed close to major transit corridors as well as increase condo ownership next to major transit corridors".
 
 >  Will you support using city resources to establish locally-owned housing–sometimes referred to as social housing–that is permanently affordable, protected from private market forces, publicly owned, and under democratic governance by the tenants?
 
 The mayor and all answering council members answered yes except Jamison Whiting. Jamison Whiting abstained due to not
 being in favor of city ownership as the main model but did support community-based and nonprofit ownership.
 
-The other questions don't fall into Minneapolis 2050 or are open ended. [2025 Minneapolis Housing Questionnaire](https://www.moreneighbors.org/2025-minneapolis-housing-questionnaire/) has all the questions and answers.
+The other questions don't fall into Minneapolis 2050 or are open ended. The [2025 Minneapolis Housing Questionnaire](https://www.moreneighbors.org/2025-minneapolis-housing-questionnaire/) has all the questions and answers.
