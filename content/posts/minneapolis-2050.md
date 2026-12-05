@@ -48,9 +48,9 @@ Handbook](https://www.minneapolismn.gov/media/-www-content-assets/documents/plan
 {{< figure
 	src="/images/land_use_built_form_side_by_side.jpg"
 	link="/images/land_use_built_form_side_by_side.jpg"
-	caption="Current Built form and Land use map. Minneapolis 2040"
-	alt="A side by side of the built form map and land use map."
-	width=2400
+	caption="Current land use map on the left and build form map on the right"
+	alt="A side by side of the land use map and built form map."
+	width=2250
 	height=1350
 >}}
 
@@ -215,11 +215,11 @@ Handbook](https://www.minneapolismn.gov/media/-www-content-assets/documents/plan
 has a couple tables at the end that list the allowed uses in the Neighborhood Mixed-Use District(CM1).
 
 {{< figure
-	src="/images/minneapolis-2050-land-use.png"
-	link="/images/minneapolis-2050-land-use.png"
+	src="/images/minneapolis-2050-land-use.jpg"
+	link="/images/minneapolis-2050-land-use.jpg"
 	caption="Proposed Minneapolis 2050 land use"
 	alt="Minneapolis 2050 Land use Map, similar to 2040 but CM1 replaces UN1, UN2, UN3, RM1 and RM2"
-	width=2400
+	width=1175
 	height=1350
 >}}
 
@@ -246,11 +246,11 @@ height would be great.
 The remaining districts are mostly fine but could be further combined to upzone transit corridors and downtown.
 
 {{< figure
-	src="/images/minneapolis-2050-built-form.png"
+	src="/images/minneapolis-2050-built-form.jpg"
 	link="/images/minneapolis-2050-built-form.png"
 	caption="Proposed Minneapolis 2050 built form"
 	alt="Minneapolis 2050 built form map, similar to 2040 but Interior built districts are combined"
-	width=2400
+	width=1175
 	height=1350
 >}}
 
