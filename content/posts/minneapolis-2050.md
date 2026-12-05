@@ -41,7 +41,7 @@ cannot. You can read about the current districts in the
 {{< figure
 	src="/images/land_use_built_form_side_by_side.jpg"
 	link="/images/land_use_built_form_side_by_side.jpg"
-	caption="Current land use map on the left and build form map on the right"
+	caption="Current land use map on the left and built form map on the right"
 	alt="A side by side of the land use map and built form map."
 	width=2250
 	height=1350
@@ -199,7 +199,7 @@ through 18 of the [City of Minneapolis Land Use Handbook](https://www.minneapoli
 	src="/images/minneapolis-2050-land-use.jpg"
 	link="/images/minneapolis-2050-land-use.jpg"
 	caption="Proposed Minneapolis 2050 land use"
-	alt="Minneapolis 2050 Land use Map, similar to 2040 but CM1 replaces UN1, UN2, UN3, RM1 and RM2"
+	alt="Minneapolis 2050 Land use Map, similar to Minneapolis 2040 but CM1 replaces UN1, UN2, UN3, RM1, RM2 and RM3, eliminating exclusively residential zoning"
 	width=1175
 	height=1350
 >}}
