@@ -179,6 +179,8 @@ Eliminating setbacks, minimum lot sizes and allowing commercial usage everywhere
 districts similar. Combining districts makes the zoning code easier to understand, spreads out development and is much
 more predictable.
 
+### Land Use Districts
+
 The current 15 land use districts are divided into 6 categories, Urban Neighborhood, Residential Mixed-Used, Commercial
 Mixed-Use, Downtown, Production and Transportation. These are abbreviated with a number next to them, indicating
 the intensity of use. UN1, UN2, UN3 are the three Urban Neighborhood districts and despite the numbers indicating
@@ -194,6 +196,10 @@ be eliminated as well, we don't need to subsidize parking more. CM1 should have 
 building looks like, to allow adaptive reuse of current single-family homes and to allow new developments to be made
 with adaptive reuse in mind. You can see what uses are allowed in the Neighborhood Mixed-Use District(CM1) in page 14
 through 18 of the [City of Minneapolis Land Use Handbook](https://www.minneapolismn.gov/media/-www-content-assets/documents/planning-and-zoning/Land-Use-Handbook.pdf)
+
+Concerns over commercial use nuisances can be addressed through policy that directly addresses those nuisances instead
+of outright banning those uses. Noise restrictions, operating hour restrictions and other such policies can be used
+instead of banning uses outright.
 
 {{< figure
 	src="/images/minneapolis-2050-land-use.jpg"
@@ -215,23 +221,58 @@ The remaining use districts CM2, CM3, CM4, DT1, DT2, PR1, PR2 and TR1 are mostly
 possible but CM3 and CM4 come with strict requirements that I wouldn't want to see expanded. DT1 and DT2 are in a
 similar situation. PR1, PR2 and TR1 are perfectly fine.
 
-The built form districts are much more pedantic, they have small changes in a handful of numbers. Many of these districts should
-be combined but coming up with all the correct numbers is quite cumbersome. Interior 1 and 2 can be replaced by Interior
-3, Corridor 3 can be replaced by Corridor 4.
+### Built Form Districts
 
-I'm not as satisfied with these built form changes as I am with the land use changes. Minneapolis 2050 built form
-districts should reduce the amount of districts and the amount of details. Currently Interior 3 allows 2.5
-stories for 1-2 unit dwellings while allowing 3 stories for all other uses, combining this into a single maximum height
-would be great. There's plenty to do with built form changes as well, increasing height limits throughout the city would
-do a great job in increasing the middle-density that is well enjoyed.
+The built form districts are much more pedantic, there are FAR ratios, maximum heights, setbacks, maximum lot coverages,
+maximum impervious surface requirements, lot dimension requirements.
 
-The remaining districts are fine but could be further combined to upzone transit corridors and downtown.
+A large goal for Minneapolis 2050 should be getting rid of redundant regulation and regulating for scale in a way that
+is easy to understand.
+
+Interior 1 and 2 should be replaced with Interior 3 and Corridor 3 replaced with Corridor 4 to reduce zoning districts.
+
+Taking inspiration from [Cambridge, MA](https://www.cambridgema.gov/cdd/projects/zoning/multifamilyhousing): eliminate unit caps, FAR ratios, minimum lots, and regulate buildings [by the number of stories above grade](https://www.abettercambridge.org/multifamily_housing).
+
+Minneapolis nearly doesn't have unit caps. Dwellings with more than four units are allowed everywhere except
+UN1 and TR1. Eliminating unit caps can be achieved by merging "Single-, two or three-family dwelling" and
+"Multiple-family dwelling, four units or more" land uses into simply "dwellings".
+
+FAR ratios are a ratio between the area of the lot and the total floor area. For example, a FAR ratio of 1 would allow
+a one-story building covering 100% of the lot as well as a two-story building covering 50% of the lot. Not only are FAR
+ratios hard to understand and don't match people's intuitions about scale, they are redundant. Height restrictions
+are a much better mechanism for controlling scale and match the intuitions that people have, no one has ever
+complained about a new building having a FAR ratio of 3.0 instead of 2.0, but they have over a six story building
+instead of a four.
+
+To encourage infill, ADU restrictions should be eliminated. Allow selling and renting ADUs as well as commercial usage.
+ADU's should fall under the same zoning restriction as the principal unit.
+
+Allowing further lot division would enable the easy construction and financing of missing middle housing, such as
+row-homes and multiplexes. Oregon's [Senate Bill 458](https://olis.oregonlegislature.gov/liz/2021R1/Measures/Overview/sb458) serves as good inspiration for this policy
+and similarly would require state legislation. This legislation allows the splitting of missing middle housing into
+separate lots, enabling them to be sold and owned individually. This eliminates HOA or condo requirements for new middle
+housing.
+
+Allow alley facing construction, and eliminate the limit of [one principal unit on a lot](https://library.municode.com/mn/minneapolis/codes/code_of_ordinances?nodeId=MICOOR_TIT20ZOCO_CH550DEST_ARTIILOCO_550.230LION1PRRESTPEZOLO).
+
+Currently Interior 3 allows 2.5 stories for 1-2 unit dwellings while allowing 3 stories for other uses. Built use
+districts for Minneapolis 2050 should have one single height maximum to make adaptive reuse easier.
+
+Alongside eliminating minimum lot sizes and setbacks, this would leave maximum heights and maximum lot areas as the main
+built form zoning tool for the city.
+
+Maximum heights and maximum lot areas are by far the easiest zoning tools for people to understand, they match the
+intuitions that people have over scale and don't penalize middle density construction.
+
+The map looks nearly the same and the scale of neighborhoods is largely untouched compared to Minneapolis 2040 with the
+policy that I've listed here. The policy would result in a wider variety of homes, thinner row-homes, small
+multiplexes at scales that are already found in many neighborhoods and more options for infill.
 
 {{< figure
 	src="/images/minneapolis-2050-built-form.jpg"
-	link="/images/minneapolis-2050-built-form.png"
+	link="/images/minneapolis-2050-built-form.jpg"
 	caption="Proposed Minneapolis 2050 built form"
-	alt="Minneapolis 2050 built form map, similar to 2040 but Interior built districts are combined"
+	alt="Minneapolis 2050 built form map, similar to 2040 but Interior built districts are combined as well as Corridor 3 and Corridor 4."
 	width=1175
 	height=1350
 >}}
