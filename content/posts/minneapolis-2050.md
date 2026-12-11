@@ -1,6 +1,6 @@
 +++
 title = 'The most important policies for Minneapolis 2050'
-description = 'Minneapolis 2050 should eliminate minimum lot sizes and setback rules while expanding neighborhood commercial usage.'
+description = 'Minneapolis 2050 should simplify built form rules and expand neighborhood commercial usage.'
 date = 2026-12-02
 tags = ['urbanism']
 ogimage = 'images/minneapolis-2050-land-use.jpg'
