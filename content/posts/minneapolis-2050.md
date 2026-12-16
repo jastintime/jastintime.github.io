@@ -2,7 +2,7 @@
 title = 'The most important policies for Minneapolis 2050'
 description = 'Minneapolis 2050 should simplify built form rules and expand neighborhood commercial usage.'
 date = 2026-12-02
-tags = ['urbanism']
+tags = ['urbanism', 'Minneapolis']
 ogimage = 'images/minneapolis-2050-land-use.jpg'
 +++
 
@@ -317,3 +317,19 @@ The mayor and all answering council members answered yes except Jamison Whiting.
 being in favor of city ownership as the main model but did support community-based and nonprofit ownership.
 
 The other questions don't fall into Minneapolis 2050 or are open ended. The [2025 Minneapolis Housing Questionnaire](https://www.moreneighbors.org/2025-minneapolis-housing-questionnaire/) has all the questions and answers.
+
+## Making this a reality
+
+The unintended consequences of our zoning code carry an enormous cost. Housing and neighborhood spaces that people would
+make no fuss about are effectively outlawed by a web of overlapping tools. Meaningful reform requires a zoning code that
+people can easily understand; we have to distill our zoning code to the absolute minimum that achieves the scale and use
+that people want.
+
+The policy I've shared here seeks to match the goals and values laid out in Minneapolis 2040; a city that increases
+opportunities for all its residents, full of abundant, affordable housing and vibrant neighborhood amenities accessible without a car.
+
+You can learn more about Minneapolis 2050 on the [city website](https://2050.minneapolismn.gov/). The city will start
+developing the plan in 2027 and collecting feedback, with the plan finalizing in 2028. There are hundreds of
+opportunities to express your vision and give elected officials feedback on what you would like to see in Minneapolis
+2050. If you'd prefer to join a group advocating for Minneapolis 2050, [Neighbors for More Neighbors](https://www.moreneighbors.org/)
+did wonderful work supporting Minneapolis 2040 and I have no doubt that they will continue that work for Minneapolis 2050.
