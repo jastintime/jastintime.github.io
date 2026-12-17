@@ -1,10 +1,13 @@
 +++
 title = 'The most important policies for Minneapolis 2050'
 description = 'Minneapolis 2050 should simplify built form rules and expand neighborhood commercial usage.'
-date = 2026-12-02
+date = 2026-12-17
 tags = ['urbanism', 'Minneapolis']
 ogimage = 'images/minneapolis-2050-land-use.jpg'
 +++
+
+_This post is alternatively available on streets.mn
+[here](https://streets.mn/2026/12/17/what-is-minneapolis-2050/)_
 
 ## What is Minneapolis 2050
 
