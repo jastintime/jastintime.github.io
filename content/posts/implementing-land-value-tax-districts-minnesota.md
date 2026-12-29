@@ -184,7 +184,9 @@ completely offset the hike, making many more projects viable.
 
 This same incentive applies to adding a second story, building an ADU, expanding a garage. The most obvious place it
 applies to is vacant lots and surface parking lots, lots which would see sharp rises in taxation if turned into useful
-buildings under our current property tax system.
+buildings under our current property tax system. Another case that is extremely important to Minneapolis and St Paul are
+office to residential conversions, the tax on improvements adds tens of millions of dollars in cost, making many
+projects less viable and require higher rents to offset this cost.
 
 This is some quick napkin math, but it should be clear that the tax on improvements is not small. Eliminating
 it on future improvements would directly result in lower rents, nicer buildings and more homes across the city.
